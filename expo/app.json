@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "RealityScanner",
+    "slug": "p46a95943c9d644b9b4b64d3db3fc4a74",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "p46a95943c9d644b9b4b64d3db3fc4a74",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.realityscanner.pxs832"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font"
+    ],
+    "android": {
+      "package": "app.realityscanner.pxs832"
+    }
+  }
+}
