@@ -2,6 +2,7 @@
 // Numbers stay numeric; units live in the cell number format.
 import type { Listing } from "@/lib/scanner/types";
 import { OKRES_BY_SLUG, okresFromLocality } from "@/lib/scanner/okresy";
+import { normalizeListingUrl } from "@/lib/scanner/listing-url";
 
 export const MAX_EXPORT_ROWS = 5000;
 
@@ -149,7 +150,7 @@ const TAIL_COLUMNS: Column[] = [
   { header: "Počet vzorků / převodů", width: 20, numFmt: "#,##0", value: benchmarkSamples },
   { header: "Datum inzerátu", width: 15, numFmt: "dd.mm.yyyy", value: publishedDate },
   { header: "Vlajky", width: 40, value: flagsText },
-  { header: "Odkaz", width: 52, link: true, value: (l) => l.url || null },
+  { header: "Odkaz", width: 52, link: true, value: (l) => (l.url ? normalizeListingUrl(l.url) : null) },
 ];
 
 /** Yield metrics are hidden for houses, so a houses-only set drops those columns entirely. */

@@ -1,4 +1,5 @@
 import type { MatchListing } from "./match.server";
+import { normalizeListingUrl } from "../scanner/listing-url";
 
 export interface EmailListing extends MatchListing {
   net_yield?: number | null;
@@ -43,7 +44,7 @@ function listingCard(l: EmailListing): string {
         <div style="font-size:12px;color:${MUTED};margin-bottom:6px;">${escape(l.city ?? "")}${l.area_m2 ? ` · ${l.area_m2} m²` : ""}</div>
         <div style="font-size:15px;font-weight:700;color:${PRIMARY};margin-bottom:6px;">${fmtPrice(l.price)}</div>
         <div style="margin-bottom:10px;">${yieldBadge(l.net_yield)}</div>
-        <a href="${l.url}" style="display:inline-block;padding:6px 14px;border-radius:6px;background:${PRIMARY};color:#fff;font-size:12px;font-weight:600;text-decoration:none;">Zobrazit inzerát</a>
+        <a href="${normalizeListingUrl(l.url)}" style="display:inline-block;padding:6px 14px;border-radius:6px;background:${PRIMARY};color:#fff;font-size:12px;font-weight:600;text-decoration:none;">Zobrazit inzerát</a>
       </td>
     </tr>
   </table>`;
@@ -107,7 +108,7 @@ export function renderDigestEmail(sections: DigestSection[]): { subject: string;
 function plainText(listings: EmailListing[], searchName: string): string {
   const head = `Nové nemovitosti pro hledání "${searchName}":\n\n`;
   const body = listings.map((l, i) =>
-    `${i + 1}. ${l.title ?? ""}\n   ${l.city ?? ""}${l.area_m2 ? ` · ${l.area_m2} m²` : ""}\n   ${fmtPrice(l.price)}${l.net_yield != null ? ` · výnos ${l.net_yield.toFixed(1)}%` : ""}\n   ${l.url}`,
+    `${i + 1}. ${l.title ?? ""}\n   ${l.city ?? ""}${l.area_m2 ? ` · ${l.area_m2} m²` : ""}\n   ${fmtPrice(l.price)}${l.net_yield != null ? ` · výnos ${l.net_yield.toFixed(1)}%` : ""}\n   ${normalizeListingUrl(l.url)}`,
   ).join("\n\n");
   return head + body + `\n\nSpravovat hlídací psy: ${APP_URL}/watchdogs\n`;
 }

@@ -6,6 +6,7 @@ import {
   listSavedListings,
   unsaveListing,
 } from "@/lib/saved-listings/saved-listings.functions";
+import { normalizeListingUrl } from "@/lib/scanner/listing-url";
 
 export const Route = createFileRoute("/_authenticated/ulozene")({
   staticData: { sitemap: false },
@@ -35,7 +36,7 @@ function SavedPage() {
           <Bookmark className="h-5 w-5 text-primary" />
           <div>
             <h1 className="text-base font-bold">Uložené inzeráty</h1>
-            <p className="text-[11px] text-muted-foreground">Tvoje oblíbené nemovitosti napříč portály.</p>
+            <p className="text-[11px] text-muted-foreground">Vaše oblíbené nemovitosti napříč portály.</p>
           </div>
           <Link to="/" className="ml-auto text-xs text-muted-foreground hover:text-foreground">← Zpět na hledání</Link>
         </div>
@@ -47,7 +48,7 @@ function SavedPage() {
         {!isLoading && saved.length === 0 && (
           <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-border py-16 text-center">
             <Bookmark className="mb-3 h-10 w-10 text-muted-foreground" />
-            <p className="text-sm text-muted-foreground">Zatím nemáš nic uloženého.</p>
+            <p className="text-sm text-muted-foreground">Zatím nemáte nic uloženého.</p>
             <Link to="/" className="mt-3 rounded-md bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90">
               Procházet inzeráty
             </Link>
@@ -59,7 +60,7 @@ function SavedPage() {
             {saved.map((s) => (
               <li key={s.id} className="flex items-center gap-3 p-3">
                 {s.image_url ? (
-                  <img src={s.image_url} alt="" loading="lazy" className="h-16 w-16 shrink-0 rounded-md object-cover" />
+                  <img src={s.image_url} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-16 w-16 shrink-0 rounded-md object-cover" />
                 ) : (
                   <div className="h-16 w-16 shrink-0 rounded-md bg-muted" />
                 )}
@@ -70,7 +71,7 @@ function SavedPage() {
                     <span>{new Date(s.created_at).toLocaleDateString("cs-CZ")}</span>
                   </div>
                   <a
-                    href={s.listing_url}
+                    href={normalizeListingUrl(s.listing_url)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="line-clamp-1 text-sm font-semibold text-foreground hover:text-primary"

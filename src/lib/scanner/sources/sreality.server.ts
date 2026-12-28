@@ -1,6 +1,7 @@
 import type { Listing, Ownership, ScanFilters } from "../types";
 import { cleanText, fmtPrice, parseArea, parseOwnership } from "../valuation";
 import { regionFromLocality } from "../kraj-mapping";
+import { normalizeListingUrl, SREALITY_SUB_SLUG_BY_ID } from "../listing-url";
 
 const SREALITY_CATEGORY_MAIN: Record<string, number> = {
   byty: 1, domy: 2, pozemky: 3, komercni: 4, ostatni: 5,
@@ -162,12 +163,12 @@ function dispSlug(name: string): string {
   return m ? m[1].toLowerCase() : "";
 }
 
-function slugify(s: string): string {
+function slugifySub(s: string): string {
   return s
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/[^a-z0-9+]+/g, "-")
     .replace(/^-+|-+$/g, "");
 }
 
@@ -179,17 +180,23 @@ const SUB_FALLBACK: Record<number, string> = {
 /**
  * Canonical Sreality detail URL has exactly six segments:
  *   /detail/{prodej|pronajem}/{byt|dum|…}/{subtype}/{locality-slug}/{hash_id}
- * A missing subtype segment 404s; a non-canonical subtype/locality slug 301s to
- * the canonical one, so any non-empty value is safe. Never fall back to
- * /hledani/… — that is a search page and does not open the listing.
+ * A missing or invalid subtype segment (like "2-kk" instead of "2+kk" or
+ * "pamatka-jine" instead of "pamatka") 404s; any valid subtype slug for the
+ * main category 301s to the canonical one. Never fall back to /hledani/… —
+ * that is a search page and does not open the listing.
  */
 function detailUrl(e: any, typeS: string, mainCb: number, name: string): string {
   const hashId = e.hash_id || "";
   const loc = locSlug(e) || "lokalita";
   const mainS = MAIN_SLUG[mainCb] || "ostatni";
 
-  const subName = typeof e.category_sub_cb === "object" ? e.category_sub_cb?.name : e.category_sub_cb;
-  let sub = typeof subName === "string" ? slugify(subName) : "";
+  const subId = typeof e.category_sub_cb === "object" ? e.category_sub_cb?.value : e.category_sub_cb;
+  let sub = typeof subId === "number" ? (SREALITY_SUB_SLUG_BY_ID[subId] ?? "") : "";
+
+  if (!sub) {
+    const subName = typeof e.category_sub_cb === "object" ? e.category_sub_cb?.name : e.category_sub_cb;
+    sub = typeof subName === "string" ? slugifySub(subName) : "";
+  }
 
   if (!sub && (mainCb === 1 || mainCb === 2)) sub = dispSlug(name);
   if (!sub && mainCb === 5) {
@@ -199,7 +206,7 @@ function detailUrl(e: any, typeS: string, mainCb: number, name: string): string 
   }
   if (!sub) sub = SUB_FALLBACK[mainCb] || "ostatni";
 
-  return `https://www.sreality.cz/detail/${typeS}/${mainS}/${sub}/${loc}/${hashId}`;
+  return normalizeListingUrl(`https://www.sreality.cz/detail/${typeS}/${mainS}/${sub}/${loc}/${hashId}`);
 }
 
 /** Sreality titles spell out the plot: "Prodej rodinného domu 116 m², pozemek 612 m²". */

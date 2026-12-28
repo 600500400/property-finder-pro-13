@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { Listing, Flag } from "@/lib/scanner/types";
+import { normalizeListingUrl } from "@/lib/scanner/listing-url";
 import { MapPin, ExternalLink, AlertTriangle } from "lucide-react";
 import { AIAnalysisButton } from "./AIAnalysisDialog";
 import { SaveBookmarkButton } from "./SaveBookmarkButton";
@@ -408,7 +409,7 @@ function ListingFull({ listing, rank }: { listing: Listing; rank?: number }) {
 
   return (
     <a
-      href={listing.url}
+      href={normalizeListingUrl(listing.url)}
       target="_blank"
       rel="noopener noreferrer"
       className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-card transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10"
@@ -672,7 +673,7 @@ function ListingCompact({ listing }: { listing: Listing }) {
   const isFallbackDate = listing.published_at_source === "fallback_now";
   return (
     <a
-      href={listing.url}
+      href={normalizeListingUrl(listing.url)}
       target="_blank"
       rel="noopener noreferrer"
       className="group flex flex-col gap-1.5 rounded-lg border border-border bg-card p-2.5 transition hover:border-primary/50"
@@ -797,7 +798,7 @@ function ListingRow({ listing }: { listing: Listing }) {
   const own = OWNERSHIP_LABEL[ownershipKey] ?? OWNERSHIP_LABEL.jine;
   return (
     <a
-      href={listing.url}
+      href={normalizeListingUrl(listing.url)}
       target="_blank"
       rel="noopener noreferrer"
       className="group flex items-center gap-3 border-b border-border bg-card px-3 py-2 transition hover:bg-muted/30"

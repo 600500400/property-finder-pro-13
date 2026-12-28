@@ -89,6 +89,18 @@ describe("Scanner: detail URL + image pro každý zdroj", () => {
           `${src.label} URL nematchuje detail regex: ${badUrls.map(l => l.url).join(", ")}`,
         ).toHaveLength(0);
 
+        // Ověříme, že první detail URL skutečně vrací HTTP 200 (ne 404 kvůli špatnému slugu).
+        const pageRes = await fetch(listings[0].url, {
+          method: "GET",
+          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125.0 Safari/537.36" },
+          redirect: "follow",
+          signal: AbortSignal.timeout(12000),
+        });
+        expect(
+          pageRes.status,
+          `${src.label} detail URL vrátil HTTP ${pageRes.status}: ${listings[0].url}`,
+        ).toBe(200);
+
         // Vezmeme první inzerát s obrázkem a ověříme, že je dostupný.
         const withImg = listings.find(l => !!l.img);
         expect(withImg, `${src.label} žádný inzerát nemá img`).toBeTruthy();

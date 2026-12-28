@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import type { Listing, ScanFilters, ScanResult, SourceKey } from "@/lib/scanner/types";
+import { normalizeListingUrl } from "@/lib/scanner/listing-url";
 import type { RentComp } from "./yield.server";
 import { indexPriceComps, computePriceCompare, type PriceCompRow } from "./price-compare";
 import { buildCsuIndexes, computeCsuHouseCompare, municipalityFromLocality, type CsuKrajRow, type CsuOkresRow, type PopulationRow, type SizeBand } from "./csu-benchmark";
@@ -239,7 +240,7 @@ export const queryListings = createServerFn({ method: "POST" })
         kraj: effectiveKraj ?? r.kraj ?? undefined,
         price,
         price_text: priceText,
-        url: r.url,
+        url: normalizeListingUrl(r.url),
         img: (r.image_url && r.image_url.includes("sdn.cz") && !r.image_url.includes("?fl="))
           ? `${r.image_url}?fl=res,1200,1200,1|shr,,20|jpg,80`
           : r.image_url ?? "",
