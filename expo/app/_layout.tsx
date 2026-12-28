@@ -17,8 +17,9 @@ import { platformStackOptions } from "../components/native/stackOptions";
 import { OSBridge } from "../components/os/OSBridge";
 import { ExpandHost } from "../components/ui/ExpandCard";
 import { ReduceMotionSync, useEntranceReady } from "../lib/motion";
-import { navigationThemes, useAppColorScheme } from "../lib/theme";
+import { navigationThemes, useAppColorScheme, useThemeColors } from "../lib/theme";
 import { ToastHost } from "../components/ui/Toast";
+import { LovableApiGate } from "../components/lovable-api-gate";
 
 // Only Quick view has a document; the phone's type check has no DOM types.
 declare const document: {
@@ -56,6 +57,7 @@ export const unstable_settings = {
 
 export default function RootLayout() {
   const scheme = useAppColorScheme();
+  const colors = useThemeColors();
   const entranceReady = useEntranceReady();
 
   useLayoutEffect(() => {
@@ -86,12 +88,24 @@ export default function RootLayout() {
                 <OSBridge />
                 <StatusBar style="auto" />
                 <ExpandHost>
-                  <Stack
-                    screenOptions={{
-                      headerShown: false,
-                      ...platformStackOptions,
-                    }}
-                  />
+                  <LovableApiGate>
+                    <Stack
+                      screenOptions={{
+                        ...platformStackOptions,
+                        headerShown: true,
+                        headerShadowVisible: false,
+                        headerBackButtonDisplayMode: "minimal",
+                        headerTintColor: colors.primary,
+                        headerTitleStyle: { color: colors.foreground },
+                        headerLargeTitleStyle: { color: colors.foreground },
+                        headerStyle: Platform.OS === "web" ? { backgroundColor: colors.background } : undefined,
+                        contentStyle: { backgroundColor: colors.background },
+                      }}
+                    >
+                      <Stack.Screen name="index" options={{ title: "Nabídky", headerLargeTitleEnabled: true }} />
+                      <Stack.Screen name="listing/[id]" options={{ title: "" }} />
+                    </Stack>
+                  </LovableApiGate>
                 </ExpandHost>
                 <ToastHost />
               </ThemeProvider>

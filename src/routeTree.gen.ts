@@ -9,106 +9,45 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SrealityVsBezrealitkySrovnaniRouteImport } from './routes/sreality-vs-bezrealitky-srovnani'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as OchranaOsobnichUdajuRouteImport } from './routes/ochrana-osobnich-udaju'
-import { Route as ObchodniPodminkyRouteImport } from './routes/obchodni-podminky'
-import { Route as MetodikaRouteImport } from './routes/metodika'
-import { Route as KontaktRouteImport } from './routes/kontakt'
-import { Route as KolikVydelavaByt2kkBrnoRouteImport } from './routes/kolik-vydelava-byt-2kk-brno'
-import { Route as KdeKoupitInvesticniByt2026RouteImport } from './routes/kde-koupit-investicni-byt-2026'
-import { Route as KalkulackaVynosuRouteImport } from './routes/kalkulacka-vynosu'
-import { Route as JakPoznatPredrazenyBytRouteImport } from './routes/jak-poznat-predrazeny-byt'
-import { Route as InvesticniNemovitostiRouteImport } from './routes/investicni-nemovitosti'
-import { Route as CenikRouteImport } from './routes/cenik'
-import { Route as AuthRouteImport } from './routes/auth'
+import { Route as IndexRouteImport } from './routes/index'
 import { Route as R5ChybInvestoraDoNemovitostiRouteImport } from './routes/5-chyb-investora-do-nemovitosti'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AuthenticatedWatchdogsRouteImport } from './routes/_authenticated/watchdogs'
-import { Route as AuthenticatedUlozeneRouteImport } from './routes/_authenticated/ulozene'
-import { Route as AuthenticatedSavedRouteImport } from './routes/_authenticated/saved'
-import { Route as AuthenticatedNastaveniInvestoraRouteImport } from './routes/_authenticated/nastaveni-investora'
-import { Route as AuthenticatedHealthRouteImport } from './routes/_authenticated/health'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CenikRouteImport } from './routes/cenik'
+import { Route as InvesticniNemovitostiRouteImport } from './routes/investicni-nemovitosti'
+import { Route as JakPoznatPredrazenyBytRouteImport } from './routes/jak-poznat-predrazeny-byt'
+import { Route as KalkulackaVynosuRouteImport } from './routes/kalkulacka-vynosu'
+import { Route as KdeKoupitInvesticniByt2026RouteImport } from './routes/kde-koupit-investicni-byt-2026'
+import { Route as KolikVydelavaByt2kkBrnoRouteImport } from './routes/kolik-vydelava-byt-2kk-brno'
+import { Route as KontaktRouteImport } from './routes/kontakt'
+import { Route as MetodikaRouteImport } from './routes/metodika'
+import { Route as ObchodniPodminkyRouteImport } from './routes/obchodni-podminky'
+import { Route as OchranaOsobnichUdajuRouteImport } from './routes/ochrana-osobnich-udaju'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SrealityVsBezrealitkySrovnaniRouteImport } from './routes/sreality-vs-bezrealitky-srovnani'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
-import { Route as ApiPublicStripeWebhookRouteImport } from './routes/api/public/stripe/webhook'
-import { Route as ApiPublicHooksRunSchedulesRouteImport } from './routes/api/public/hooks/run-schedules'
-import { Route as ApiPublicCronScrapeSrealityRouteImport } from './routes/api/public/cron/scrape-sreality'
-import { Route as ApiPublicCronScrapeRealitymixRouteImport } from './routes/api/public/cron/scrape-realitymix'
-import { Route as ApiPublicCronScrapeIdnesRouteImport } from './routes/api/public/cron/scrape-idnes'
-import { Route as ApiPublicCronScrapeHyperinzerceRouteImport } from './routes/api/public/cron/scrape-hyperinzerce'
-import { Route as ApiPublicCronScrapeBezrealitkyRouteImport } from './routes/api/public/cron/scrape-bezrealitky'
-import { Route as ApiPublicCronScrapeBazosRouteImport } from './routes/api/public/cron/scrape-bazos'
-import { Route as ApiPublicCronScrapeAnnonceRouteImport } from './routes/api/public/cron/scrape-annonce'
-import { Route as ApiPublicCronHealthCheckRouteImport } from './routes/api/public/cron/health-check'
-import { Route as ApiPublicCronDailyDigestRouteImport } from './routes/api/public/cron/daily-digest'
+import { Route as AuthenticatedHealthRouteImport } from './routes/_authenticated/health'
+import { Route as AuthenticatedNastaveniInvestoraRouteImport } from './routes/_authenticated/nastaveni-investora'
+import { Route as AuthenticatedSavedRouteImport } from './routes/_authenticated/saved'
+import { Route as AuthenticatedUlozeneRouteImport } from './routes/_authenticated/ulozene'
+import { Route as AuthenticatedWatchdogsRouteImport } from './routes/_authenticated/watchdogs'
+import { Route as ApiPublicVersionRouteImport } from './routes/api/public/version'
 import { Route as ApiPublicCronCsuCalibrationRouteImport } from './routes/api/public/cron/csu-calibration'
+import { Route as ApiPublicCronDailyDigestRouteImport } from './routes/api/public/cron/daily-digest'
+import { Route as ApiPublicCronHealthCheckRouteImport } from './routes/api/public/cron/health-check'
+import { Route as ApiPublicCronScrapeAnnonceRouteImport } from './routes/api/public/cron/scrape-annonce'
+import { Route as ApiPublicCronScrapeBazosRouteImport } from './routes/api/public/cron/scrape-bazos'
+import { Route as ApiPublicCronScrapeBezrealitkyRouteImport } from './routes/api/public/cron/scrape-bezrealitky'
+import { Route as ApiPublicCronScrapeHyperinzerceRouteImport } from './routes/api/public/cron/scrape-hyperinzerce'
+import { Route as ApiPublicCronScrapeIdnesRouteImport } from './routes/api/public/cron/scrape-idnes'
+import { Route as ApiPublicCronScrapeRealitymixRouteImport } from './routes/api/public/cron/scrape-realitymix'
+import { Route as ApiPublicCronScrapeSrealityRouteImport } from './routes/api/public/cron/scrape-sreality'
+import { Route as ApiPublicHooksRunSchedulesRouteImport } from './routes/api/public/hooks/run-schedules'
+import { Route as ApiPublicStripeWebhookRouteImport } from './routes/api/public/stripe/webhook'
 
-const SrealityVsBezrealitkySrovnaniRoute =
-  SrealityVsBezrealitkySrovnaniRouteImport.update({
-    id: '/sreality-vs-bezrealitky-srovnani',
-    path: '/sreality-vs-bezrealitky-srovnani',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const OchranaOsobnichUdajuRoute = OchranaOsobnichUdajuRouteImport.update({
-  id: '/ochrana-osobnich-udaju',
-  path: '/ochrana-osobnich-udaju',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ObchodniPodminkyRoute = ObchodniPodminkyRouteImport.update({
-  id: '/obchodni-podminky',
-  path: '/obchodni-podminky',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MetodikaRoute = MetodikaRouteImport.update({
-  id: '/metodika',
-  path: '/metodika',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KontaktRoute = KontaktRouteImport.update({
-  id: '/kontakt',
-  path: '/kontakt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KolikVydelavaByt2kkBrnoRoute = KolikVydelavaByt2kkBrnoRouteImport.update({
-  id: '/kolik-vydelava-byt-2kk-brno',
-  path: '/kolik-vydelava-byt-2kk-brno',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KdeKoupitInvesticniByt2026Route =
-  KdeKoupitInvesticniByt2026RouteImport.update({
-    id: '/kde-koupit-investicni-byt-2026',
-    path: '/kde-koupit-investicni-byt-2026',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const KalkulackaVynosuRoute = KalkulackaVynosuRouteImport.update({
-  id: '/kalkulacka-vynosu',
-  path: '/kalkulacka-vynosu',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JakPoznatPredrazenyBytRoute = JakPoznatPredrazenyBytRouteImport.update({
-  id: '/jak-poznat-predrazeny-byt',
-  path: '/jak-poznat-predrazeny-byt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const InvesticniNemovitostiRoute = InvesticniNemovitostiRouteImport.update({
-  id: '/investicni-nemovitosti',
-  path: '/investicni-nemovitosti',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CenikRoute = CenikRouteImport.update({
-  id: '/cenik',
-  path: '/cenik',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const R5ChybInvestoraDoNemovitostiRoute =
@@ -121,24 +60,81 @@ const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
   id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedWatchdogsRoute = AuthenticatedWatchdogsRouteImport.update({
-  id: '/watchdogs',
-  path: '/watchdogs',
+const CenikRoute = CenikRouteImport.update({
+  id: '/cenik',
+  path: '/cenik',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InvesticniNemovitostiRoute = InvesticniNemovitostiRouteImport.update({
+  id: '/investicni-nemovitosti',
+  path: '/investicni-nemovitosti',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JakPoznatPredrazenyBytRoute = JakPoznatPredrazenyBytRouteImport.update({
+  id: '/jak-poznat-predrazeny-byt',
+  path: '/jak-poznat-predrazeny-byt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KalkulackaVynosuRoute = KalkulackaVynosuRouteImport.update({
+  id: '/kalkulacka-vynosu',
+  path: '/kalkulacka-vynosu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KdeKoupitInvesticniByt2026Route =
+  KdeKoupitInvesticniByt2026RouteImport.update({
+    id: '/kde-koupit-investicni-byt-2026',
+    path: '/kde-koupit-investicni-byt-2026',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KolikVydelavaByt2kkBrnoRoute = KolikVydelavaByt2kkBrnoRouteImport.update({
+  id: '/kolik-vydelava-byt-2kk-brno',
+  path: '/kolik-vydelava-byt-2kk-brno',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KontaktRoute = KontaktRouteImport.update({
+  id: '/kontakt',
+  path: '/kontakt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MetodikaRoute = MetodikaRouteImport.update({
+  id: '/metodika',
+  path: '/metodika',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ObchodniPodminkyRoute = ObchodniPodminkyRouteImport.update({
+  id: '/obchodni-podminky',
+  path: '/obchodni-podminky',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OchranaOsobnichUdajuRoute = OchranaOsobnichUdajuRouteImport.update({
+  id: '/ochrana-osobnich-udaju',
+  path: '/ochrana-osobnich-udaju',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SrealityVsBezrealitkySrovnaniRoute =
+  SrealityVsBezrealitkySrovnaniRouteImport.update({
+    id: '/sreality-vs-bezrealitky-srovnani',
+    path: '/sreality-vs-bezrealitky-srovnani',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedUlozeneRoute = AuthenticatedUlozeneRouteImport.update({
-  id: '/ulozene',
-  path: '/ulozene',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedSavedRoute = AuthenticatedSavedRouteImport.update({
-  id: '/saved',
-  path: '/saved',
+const AuthenticatedHealthRoute = AuthenticatedHealthRouteImport.update({
+  id: '/health',
+  path: '/health',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedNastaveniInvestoraRoute =
@@ -147,73 +143,30 @@ const AuthenticatedNastaveniInvestoraRoute =
     path: '/nastaveni-investora',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedHealthRoute = AuthenticatedHealthRouteImport.update({
-  id: '/health',
-  path: '/health',
+const AuthenticatedSavedRoute = AuthenticatedSavedRouteImport.update({
+  id: '/saved',
+  path: '/saved',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
-  id: '/admin',
-  path: '/admin',
+const AuthenticatedUlozeneRoute = AuthenticatedUlozeneRouteImport.update({
+  id: '/ulozene',
+  path: '/ulozene',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const ApiPublicStripeWebhookRoute = ApiPublicStripeWebhookRouteImport.update({
-  id: '/api/public/stripe/webhook',
-  path: '/api/public/stripe/webhook',
+const AuthenticatedWatchdogsRoute = AuthenticatedWatchdogsRouteImport.update({
+  id: '/watchdogs',
+  path: '/watchdogs',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const ApiPublicVersionRoute = ApiPublicVersionRouteImport.update({
+  id: '/api/public/version',
+  path: '/api/public/version',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicHooksRunSchedulesRoute =
-  ApiPublicHooksRunSchedulesRouteImport.update({
-    id: '/api/public/hooks/run-schedules',
-    path: '/api/public/hooks/run-schedules',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeSrealityRoute =
-  ApiPublicCronScrapeSrealityRouteImport.update({
-    id: '/api/public/cron/scrape-sreality',
-    path: '/api/public/cron/scrape-sreality',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeRealitymixRoute =
-  ApiPublicCronScrapeRealitymixRouteImport.update({
-    id: '/api/public/cron/scrape-realitymix',
-    path: '/api/public/cron/scrape-realitymix',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeIdnesRoute =
-  ApiPublicCronScrapeIdnesRouteImport.update({
-    id: '/api/public/cron/scrape-idnes',
-    path: '/api/public/cron/scrape-idnes',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeHyperinzerceRoute =
-  ApiPublicCronScrapeHyperinzerceRouteImport.update({
-    id: '/api/public/cron/scrape-hyperinzerce',
-    path: '/api/public/cron/scrape-hyperinzerce',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeBezrealitkyRoute =
-  ApiPublicCronScrapeBezrealitkyRouteImport.update({
-    id: '/api/public/cron/scrape-bezrealitky',
-    path: '/api/public/cron/scrape-bezrealitky',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeBazosRoute =
-  ApiPublicCronScrapeBazosRouteImport.update({
-    id: '/api/public/cron/scrape-bazos',
-    path: '/api/public/cron/scrape-bazos',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronScrapeAnnonceRoute =
-  ApiPublicCronScrapeAnnonceRouteImport.update({
-    id: '/api/public/cron/scrape-annonce',
-    path: '/api/public/cron/scrape-annonce',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicCronHealthCheckRoute =
-  ApiPublicCronHealthCheckRouteImport.update({
-    id: '/api/public/cron/health-check',
-    path: '/api/public/cron/health-check',
+const ApiPublicCronCsuCalibrationRoute =
+  ApiPublicCronCsuCalibrationRouteImport.update({
+    id: '/api/public/cron/csu-calibration',
+    path: '/api/public/cron/csu-calibration',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ApiPublicCronDailyDigestRoute =
@@ -222,12 +175,65 @@ const ApiPublicCronDailyDigestRoute =
     path: '/api/public/cron/daily-digest',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiPublicCronCsuCalibrationRoute =
-  ApiPublicCronCsuCalibrationRouteImport.update({
-    id: '/api/public/cron/csu-calibration',
-    path: '/api/public/cron/csu-calibration',
+const ApiPublicCronHealthCheckRoute =
+  ApiPublicCronHealthCheckRouteImport.update({
+    id: '/api/public/cron/health-check',
+    path: '/api/public/cron/health-check',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ApiPublicCronScrapeAnnonceRoute =
+  ApiPublicCronScrapeAnnonceRouteImport.update({
+    id: '/api/public/cron/scrape-annonce',
+    path: '/api/public/cron/scrape-annonce',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeBazosRoute =
+  ApiPublicCronScrapeBazosRouteImport.update({
+    id: '/api/public/cron/scrape-bazos',
+    path: '/api/public/cron/scrape-bazos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeBezrealitkyRoute =
+  ApiPublicCronScrapeBezrealitkyRouteImport.update({
+    id: '/api/public/cron/scrape-bezrealitky',
+    path: '/api/public/cron/scrape-bezrealitky',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeHyperinzerceRoute =
+  ApiPublicCronScrapeHyperinzerceRouteImport.update({
+    id: '/api/public/cron/scrape-hyperinzerce',
+    path: '/api/public/cron/scrape-hyperinzerce',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeIdnesRoute =
+  ApiPublicCronScrapeIdnesRouteImport.update({
+    id: '/api/public/cron/scrape-idnes',
+    path: '/api/public/cron/scrape-idnes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeRealitymixRoute =
+  ApiPublicCronScrapeRealitymixRouteImport.update({
+    id: '/api/public/cron/scrape-realitymix',
+    path: '/api/public/cron/scrape-realitymix',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicCronScrapeSrealityRoute =
+  ApiPublicCronScrapeSrealityRouteImport.update({
+    id: '/api/public/cron/scrape-sreality',
+    path: '/api/public/cron/scrape-sreality',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicHooksRunSchedulesRoute =
+  ApiPublicHooksRunSchedulesRouteImport.update({
+    id: '/api/public/hooks/run-schedules',
+    path: '/api/public/hooks/run-schedules',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicStripeWebhookRoute = ApiPublicStripeWebhookRouteImport.update({
+  id: '/api/public/stripe/webhook',
+  path: '/api/public/stripe/webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -251,6 +257,7 @@ export interface FileRoutesByFullPath {
   '/saved': typeof AuthenticatedSavedRoute
   '/ulozene': typeof AuthenticatedUlozeneRoute
   '/watchdogs': typeof AuthenticatedWatchdogsRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/cron/csu-calibration': typeof ApiPublicCronCsuCalibrationRoute
   '/api/public/cron/daily-digest': typeof ApiPublicCronDailyDigestRoute
   '/api/public/cron/health-check': typeof ApiPublicCronHealthCheckRoute
@@ -286,6 +293,7 @@ export interface FileRoutesByTo {
   '/saved': typeof AuthenticatedSavedRoute
   '/ulozene': typeof AuthenticatedUlozeneRoute
   '/watchdogs': typeof AuthenticatedWatchdogsRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/cron/csu-calibration': typeof ApiPublicCronCsuCalibrationRoute
   '/api/public/cron/daily-digest': typeof ApiPublicCronDailyDigestRoute
   '/api/public/cron/health-check': typeof ApiPublicCronHealthCheckRoute
@@ -323,6 +331,7 @@ export interface FileRoutesById {
   '/_authenticated/saved': typeof AuthenticatedSavedRoute
   '/_authenticated/ulozene': typeof AuthenticatedUlozeneRoute
   '/_authenticated/watchdogs': typeof AuthenticatedWatchdogsRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
   '/api/public/cron/csu-calibration': typeof ApiPublicCronCsuCalibrationRoute
   '/api/public/cron/daily-digest': typeof ApiPublicCronDailyDigestRoute
   '/api/public/cron/health-check': typeof ApiPublicCronHealthCheckRoute
@@ -360,6 +369,7 @@ export interface FileRouteTypes {
     | '/saved'
     | '/ulozene'
     | '/watchdogs'
+    | '/api/public/version'
     | '/api/public/cron/csu-calibration'
     | '/api/public/cron/daily-digest'
     | '/api/public/cron/health-check'
@@ -395,6 +405,7 @@ export interface FileRouteTypes {
     | '/saved'
     | '/ulozene'
     | '/watchdogs'
+    | '/api/public/version'
     | '/api/public/cron/csu-calibration'
     | '/api/public/cron/daily-digest'
     | '/api/public/cron/health-check'
@@ -431,6 +442,7 @@ export interface FileRouteTypes {
     | '/_authenticated/saved'
     | '/_authenticated/ulozene'
     | '/_authenticated/watchdogs'
+    | '/api/public/version'
     | '/api/public/cron/csu-calibration'
     | '/api/public/cron/daily-digest'
     | '/api/public/cron/health-check'
@@ -462,6 +474,7 @@ export interface RootRouteChildren {
   OchranaOsobnichUdajuRoute: typeof OchranaOsobnichUdajuRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SrealityVsBezrealitkySrovnaniRoute: typeof SrealityVsBezrealitkySrovnaniRoute
+  ApiPublicVersionRoute: typeof ApiPublicVersionRoute
   ApiPublicCronCsuCalibrationRoute: typeof ApiPublicCronCsuCalibrationRoute
   ApiPublicCronDailyDigestRoute: typeof ApiPublicCronDailyDigestRoute
   ApiPublicCronHealthCheckRoute: typeof ApiPublicCronHealthCheckRoute
@@ -478,95 +491,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sreality-vs-bezrealitky-srovnani': {
-      id: '/sreality-vs-bezrealitky-srovnani'
-      path: '/sreality-vs-bezrealitky-srovnani'
-      fullPath: '/sreality-vs-bezrealitky-srovnani'
-      preLoaderRoute: typeof SrealityVsBezrealitkySrovnaniRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ochrana-osobnich-udaju': {
-      id: '/ochrana-osobnich-udaju'
-      path: '/ochrana-osobnich-udaju'
-      fullPath: '/ochrana-osobnich-udaju'
-      preLoaderRoute: typeof OchranaOsobnichUdajuRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/obchodni-podminky': {
-      id: '/obchodni-podminky'
-      path: '/obchodni-podminky'
-      fullPath: '/obchodni-podminky'
-      preLoaderRoute: typeof ObchodniPodminkyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/metodika': {
-      id: '/metodika'
-      path: '/metodika'
-      fullPath: '/metodika'
-      preLoaderRoute: typeof MetodikaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kontakt': {
-      id: '/kontakt'
-      path: '/kontakt'
-      fullPath: '/kontakt'
-      preLoaderRoute: typeof KontaktRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kolik-vydelava-byt-2kk-brno': {
-      id: '/kolik-vydelava-byt-2kk-brno'
-      path: '/kolik-vydelava-byt-2kk-brno'
-      fullPath: '/kolik-vydelava-byt-2kk-brno'
-      preLoaderRoute: typeof KolikVydelavaByt2kkBrnoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kde-koupit-investicni-byt-2026': {
-      id: '/kde-koupit-investicni-byt-2026'
-      path: '/kde-koupit-investicni-byt-2026'
-      fullPath: '/kde-koupit-investicni-byt-2026'
-      preLoaderRoute: typeof KdeKoupitInvesticniByt2026RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kalkulacka-vynosu': {
-      id: '/kalkulacka-vynosu'
-      path: '/kalkulacka-vynosu'
-      fullPath: '/kalkulacka-vynosu'
-      preLoaderRoute: typeof KalkulackaVynosuRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/jak-poznat-predrazeny-byt': {
-      id: '/jak-poznat-predrazeny-byt'
-      path: '/jak-poznat-predrazeny-byt'
-      fullPath: '/jak-poznat-predrazeny-byt'
-      preLoaderRoute: typeof JakPoznatPredrazenyBytRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/investicni-nemovitosti': {
-      id: '/investicni-nemovitosti'
-      path: '/investicni-nemovitosti'
-      fullPath: '/investicni-nemovitosti'
-      preLoaderRoute: typeof InvesticniNemovitostiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cenik': {
-      id: '/cenik'
-      path: '/cenik'
-      fullPath: '/cenik'
-      preLoaderRoute: typeof CenikRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/5-chyb-investora-do-nemovitosti': {
@@ -583,39 +512,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/watchdogs': {
-      id: '/_authenticated/watchdogs'
-      path: '/watchdogs'
-      fullPath: '/watchdogs'
-      preLoaderRoute: typeof AuthenticatedWatchdogsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+    '/cenik': {
+      id: '/cenik'
+      path: '/cenik'
+      fullPath: '/cenik'
+      preLoaderRoute: typeof CenikRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/ulozene': {
-      id: '/_authenticated/ulozene'
-      path: '/ulozene'
-      fullPath: '/ulozene'
-      preLoaderRoute: typeof AuthenticatedUlozeneRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+    '/investicni-nemovitosti': {
+      id: '/investicni-nemovitosti'
+      path: '/investicni-nemovitosti'
+      fullPath: '/investicni-nemovitosti'
+      preLoaderRoute: typeof InvesticniNemovitostiRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/saved': {
-      id: '/_authenticated/saved'
-      path: '/saved'
-      fullPath: '/saved'
-      preLoaderRoute: typeof AuthenticatedSavedRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+    '/jak-poznat-predrazeny-byt': {
+      id: '/jak-poznat-predrazeny-byt'
+      path: '/jak-poznat-predrazeny-byt'
+      fullPath: '/jak-poznat-predrazeny-byt'
+      preLoaderRoute: typeof JakPoznatPredrazenyBytRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/nastaveni-investora': {
-      id: '/_authenticated/nastaveni-investora'
-      path: '/nastaveni-investora'
-      fullPath: '/nastaveni-investora'
-      preLoaderRoute: typeof AuthenticatedNastaveniInvestoraRouteImport
+    '/kalkulacka-vynosu': {
+      id: '/kalkulacka-vynosu'
+      path: '/kalkulacka-vynosu'
+      fullPath: '/kalkulacka-vynosu'
+      preLoaderRoute: typeof KalkulackaVynosuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kde-koupit-investicni-byt-2026': {
+      id: '/kde-koupit-investicni-byt-2026'
+      path: '/kde-koupit-investicni-byt-2026'
+      fullPath: '/kde-koupit-investicni-byt-2026'
+      preLoaderRoute: typeof KdeKoupitInvesticniByt2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kolik-vydelava-byt-2kk-brno': {
+      id: '/kolik-vydelava-byt-2kk-brno'
+      path: '/kolik-vydelava-byt-2kk-brno'
+      fullPath: '/kolik-vydelava-byt-2kk-brno'
+      preLoaderRoute: typeof KolikVydelavaByt2kkBrnoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kontakt': {
+      id: '/kontakt'
+      path: '/kontakt'
+      fullPath: '/kontakt'
+      preLoaderRoute: typeof KontaktRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/metodika': {
+      id: '/metodika'
+      path: '/metodika'
+      fullPath: '/metodika'
+      preLoaderRoute: typeof MetodikaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/obchodni-podminky': {
+      id: '/obchodni-podminky'
+      path: '/obchodni-podminky'
+      fullPath: '/obchodni-podminky'
+      preLoaderRoute: typeof ObchodniPodminkyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ochrana-osobnich-udaju': {
+      id: '/ochrana-osobnich-udaju'
+      path: '/ochrana-osobnich-udaju'
+      fullPath: '/ochrana-osobnich-udaju'
+      preLoaderRoute: typeof OchranaOsobnichUdajuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sreality-vs-bezrealitky-srovnani': {
+      id: '/sreality-vs-bezrealitky-srovnani'
+      path: '/sreality-vs-bezrealitky-srovnani'
+      fullPath: '/sreality-vs-bezrealitky-srovnani'
+      preLoaderRoute: typeof SrealityVsBezrealitkySrovnaniRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/admin': {
+      id: '/_authenticated/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AuthenticatedAdminRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/health': {
@@ -625,81 +617,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedHealthRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/admin': {
-      id: '/_authenticated/admin'
-      path: '/admin'
-      fullPath: '/admin'
-      preLoaderRoute: typeof AuthenticatedAdminRouteImport
+    '/_authenticated/nastaveni-investora': {
+      id: '/_authenticated/nastaveni-investora'
+      path: '/nastaveni-investora'
+      fullPath: '/nastaveni-investora'
+      preLoaderRoute: typeof AuthenticatedNastaveniInvestoraRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/api/public/stripe/webhook': {
-      id: '/api/public/stripe/webhook'
-      path: '/api/public/stripe/webhook'
-      fullPath: '/api/public/stripe/webhook'
-      preLoaderRoute: typeof ApiPublicStripeWebhookRouteImport
+    '/_authenticated/saved': {
+      id: '/_authenticated/saved'
+      path: '/saved'
+      fullPath: '/saved'
+      preLoaderRoute: typeof AuthenticatedSavedRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ulozene': {
+      id: '/_authenticated/ulozene'
+      path: '/ulozene'
+      fullPath: '/ulozene'
+      preLoaderRoute: typeof AuthenticatedUlozeneRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/watchdogs': {
+      id: '/_authenticated/watchdogs'
+      path: '/watchdogs'
+      fullPath: '/watchdogs'
+      preLoaderRoute: typeof AuthenticatedWatchdogsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/api/public/version': {
+      id: '/api/public/version'
+      path: '/api/public/version'
+      fullPath: '/api/public/version'
+      preLoaderRoute: typeof ApiPublicVersionRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/hooks/run-schedules': {
-      id: '/api/public/hooks/run-schedules'
-      path: '/api/public/hooks/run-schedules'
-      fullPath: '/api/public/hooks/run-schedules'
-      preLoaderRoute: typeof ApiPublicHooksRunSchedulesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-sreality': {
-      id: '/api/public/cron/scrape-sreality'
-      path: '/api/public/cron/scrape-sreality'
-      fullPath: '/api/public/cron/scrape-sreality'
-      preLoaderRoute: typeof ApiPublicCronScrapeSrealityRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-realitymix': {
-      id: '/api/public/cron/scrape-realitymix'
-      path: '/api/public/cron/scrape-realitymix'
-      fullPath: '/api/public/cron/scrape-realitymix'
-      preLoaderRoute: typeof ApiPublicCronScrapeRealitymixRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-idnes': {
-      id: '/api/public/cron/scrape-idnes'
-      path: '/api/public/cron/scrape-idnes'
-      fullPath: '/api/public/cron/scrape-idnes'
-      preLoaderRoute: typeof ApiPublicCronScrapeIdnesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-hyperinzerce': {
-      id: '/api/public/cron/scrape-hyperinzerce'
-      path: '/api/public/cron/scrape-hyperinzerce'
-      fullPath: '/api/public/cron/scrape-hyperinzerce'
-      preLoaderRoute: typeof ApiPublicCronScrapeHyperinzerceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-bezrealitky': {
-      id: '/api/public/cron/scrape-bezrealitky'
-      path: '/api/public/cron/scrape-bezrealitky'
-      fullPath: '/api/public/cron/scrape-bezrealitky'
-      preLoaderRoute: typeof ApiPublicCronScrapeBezrealitkyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-bazos': {
-      id: '/api/public/cron/scrape-bazos'
-      path: '/api/public/cron/scrape-bazos'
-      fullPath: '/api/public/cron/scrape-bazos'
-      preLoaderRoute: typeof ApiPublicCronScrapeBazosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/scrape-annonce': {
-      id: '/api/public/cron/scrape-annonce'
-      path: '/api/public/cron/scrape-annonce'
-      fullPath: '/api/public/cron/scrape-annonce'
-      preLoaderRoute: typeof ApiPublicCronScrapeAnnonceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/cron/health-check': {
-      id: '/api/public/cron/health-check'
-      path: '/api/public/cron/health-check'
-      fullPath: '/api/public/cron/health-check'
-      preLoaderRoute: typeof ApiPublicCronHealthCheckRouteImport
+    '/api/public/cron/csu-calibration': {
+      id: '/api/public/cron/csu-calibration'
+      path: '/api/public/cron/csu-calibration'
+      fullPath: '/api/public/cron/csu-calibration'
+      preLoaderRoute: typeof ApiPublicCronCsuCalibrationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/cron/daily-digest': {
@@ -709,11 +666,74 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicCronDailyDigestRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/cron/csu-calibration': {
-      id: '/api/public/cron/csu-calibration'
-      path: '/api/public/cron/csu-calibration'
-      fullPath: '/api/public/cron/csu-calibration'
-      preLoaderRoute: typeof ApiPublicCronCsuCalibrationRouteImport
+    '/api/public/cron/health-check': {
+      id: '/api/public/cron/health-check'
+      path: '/api/public/cron/health-check'
+      fullPath: '/api/public/cron/health-check'
+      preLoaderRoute: typeof ApiPublicCronHealthCheckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-annonce': {
+      id: '/api/public/cron/scrape-annonce'
+      path: '/api/public/cron/scrape-annonce'
+      fullPath: '/api/public/cron/scrape-annonce'
+      preLoaderRoute: typeof ApiPublicCronScrapeAnnonceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-bazos': {
+      id: '/api/public/cron/scrape-bazos'
+      path: '/api/public/cron/scrape-bazos'
+      fullPath: '/api/public/cron/scrape-bazos'
+      preLoaderRoute: typeof ApiPublicCronScrapeBazosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-bezrealitky': {
+      id: '/api/public/cron/scrape-bezrealitky'
+      path: '/api/public/cron/scrape-bezrealitky'
+      fullPath: '/api/public/cron/scrape-bezrealitky'
+      preLoaderRoute: typeof ApiPublicCronScrapeBezrealitkyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-hyperinzerce': {
+      id: '/api/public/cron/scrape-hyperinzerce'
+      path: '/api/public/cron/scrape-hyperinzerce'
+      fullPath: '/api/public/cron/scrape-hyperinzerce'
+      preLoaderRoute: typeof ApiPublicCronScrapeHyperinzerceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-idnes': {
+      id: '/api/public/cron/scrape-idnes'
+      path: '/api/public/cron/scrape-idnes'
+      fullPath: '/api/public/cron/scrape-idnes'
+      preLoaderRoute: typeof ApiPublicCronScrapeIdnesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-realitymix': {
+      id: '/api/public/cron/scrape-realitymix'
+      path: '/api/public/cron/scrape-realitymix'
+      fullPath: '/api/public/cron/scrape-realitymix'
+      preLoaderRoute: typeof ApiPublicCronScrapeRealitymixRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/cron/scrape-sreality': {
+      id: '/api/public/cron/scrape-sreality'
+      path: '/api/public/cron/scrape-sreality'
+      fullPath: '/api/public/cron/scrape-sreality'
+      preLoaderRoute: typeof ApiPublicCronScrapeSrealityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/hooks/run-schedules': {
+      id: '/api/public/hooks/run-schedules'
+      path: '/api/public/hooks/run-schedules'
+      fullPath: '/api/public/hooks/run-schedules'
+      preLoaderRoute: typeof ApiPublicHooksRunSchedulesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/stripe/webhook': {
+      id: '/api/public/stripe/webhook'
+      path: '/api/public/stripe/webhook'
+      fullPath: '/api/public/stripe/webhook'
+      preLoaderRoute: typeof ApiPublicStripeWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -757,6 +777,7 @@ const rootRouteChildren: RootRouteChildren = {
   OchranaOsobnichUdajuRoute: OchranaOsobnichUdajuRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SrealityVsBezrealitkySrovnaniRoute: SrealityVsBezrealitkySrovnaniRoute,
+  ApiPublicVersionRoute: ApiPublicVersionRoute,
   ApiPublicCronCsuCalibrationRoute: ApiPublicCronCsuCalibrationRoute,
   ApiPublicCronDailyDigestRoute: ApiPublicCronDailyDigestRoute,
   ApiPublicCronHealthCheckRoute: ApiPublicCronHealthCheckRoute,
