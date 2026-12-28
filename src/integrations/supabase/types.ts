@@ -18,21 +18,22 @@ export type Database = {
         Row: {
           created_at: string
           model: string
-          payload: Json
+          payload: NonNullable<Json>
           url: string
           url_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           model: string
-          payload: Json
+          payload: NonNullable<Json>
           url: string
           url_hash: string
         }
         Update: {
           created_at?: string
           model?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           url?: string
           url_hash?: string
         }
@@ -45,6 +46,7 @@ export type Database = {
           listing_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -74,6 +76,7 @@ export type Database = {
           lock_until: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           checkout_attempt?: Json | null
           lock_token?: string | null
@@ -95,6 +98,7 @@ export type Database = {
           sample_count: number
           singleton: boolean
         }
+        ComputedFields: never
         Insert: {
           computed_at?: string
           median_ratio: number
@@ -118,6 +122,7 @@ export type Database = {
           size_band: string
           typical_area_m2: number | null
         }
+        ComputedFields: never
         Insert: {
           computed_at?: string
           factor: number
@@ -145,6 +150,7 @@ export type Database = {
           size_band: string
           typical_area_m2: number | null
         }
+        ComputedFields: never
         Insert: {
           computed_at?: string
           factor: number
@@ -175,6 +181,7 @@ export type Database = {
           price_avg: number | null
           transfers: number | null
         }
+        ComputedFields: never
         Insert: {
           avg_size_m2?: number | null
           band?: string | null
@@ -217,6 +224,7 @@ export type Database = {
           transfers: number | null
           uplift_factor: number | null
         }
+        ComputedFields: never
         Insert: {
           avg_size_m2?: number | null
           band?: string | null
@@ -263,6 +271,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error?: string | null
@@ -292,7 +301,7 @@ export type Database = {
           description_snippet: string | null
           external_id: string
           first_seen_at: string
-          flags: Json
+          flags: NonNullable<Json>
           house_subtype: string | null
           id: string
           image_url: string | null
@@ -305,11 +314,12 @@ export type Database = {
           price: number | null
           price_per_m2: number | null
           property_type: string | null
-          raw_data: Json
+          raw_data: NonNullable<Json>
           source: string
           title: string | null
           url: string
         }
+        ComputedFields: never
         Insert: {
           area_m2?: number | null
           area_type?: string | null
@@ -318,7 +328,7 @@ export type Database = {
           description_snippet?: string | null
           external_id: string
           first_seen_at?: string
-          flags?: Json
+          flags?: NonNullable<Json>
           house_subtype?: string | null
           id?: string
           image_url?: string | null
@@ -329,9 +339,9 @@ export type Database = {
           ownership?: string | null
           ownership_confidence?: string | null
           price?: number | null
-          price_per_m2?: number | null
+          price_per_m2?: never
           property_type?: string | null
-          raw_data?: Json
+          raw_data?: NonNullable<Json>
           source: string
           title?: string | null
           url: string
@@ -344,7 +354,7 @@ export type Database = {
           description_snippet?: string | null
           external_id?: string
           first_seen_at?: string
-          flags?: Json
+          flags?: NonNullable<Json>
           house_subtype?: string | null
           id?: string
           image_url?: string | null
@@ -355,9 +365,9 @@ export type Database = {
           ownership?: string | null
           ownership_confidence?: string | null
           price?: number | null
-          price_per_m2?: number | null
+          price_per_m2?: never
           property_type?: string | null
-          raw_data?: Json
+          raw_data?: NonNullable<Json>
           source?: string
           title?: string | null
           url?: string
@@ -374,6 +384,7 @@ export type Database = {
           revoked_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           granted_at?: string
           granted_by?: string | null
@@ -403,6 +414,7 @@ export type Database = {
           name_norm: string
           population: number
         }
+        ComputedFields: never
         Insert: {
           id?: number
           is_ambiguous_in_kraj?: boolean
@@ -427,6 +439,7 @@ export type Database = {
           email: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -442,15 +455,16 @@ export type Database = {
       saved_filters: {
         Row: {
           created_at: string
-          filters: Json
+          filters: NonNullable<Json>
           id: string
           name: string
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          filters: Json
+          filters: NonNullable<Json>
           id?: string
           name: string
           updated_at?: string
@@ -458,7 +472,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          filters?: Json
+          filters?: NonNullable<Json>
           id?: string
           name?: string
           updated_at?: string
@@ -479,6 +493,7 @@ export type Database = {
           source: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           area_m2?: number | null
           created_at?: string
@@ -508,7 +523,7 @@ export type Database = {
       saved_searches: {
         Row: {
           created_at: string
-          filters: Json
+          filters: NonNullable<Json>
           frequency: string
           id: string
           is_active: boolean
@@ -517,9 +532,10 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          filters: Json
+          filters: NonNullable<Json>
           frequency: string
           id?: string
           is_active?: boolean
@@ -530,7 +546,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          filters?: Json
+          filters?: NonNullable<Json>
           frequency?: string
           id?: string
           is_active?: boolean
@@ -548,17 +564,18 @@ export type Database = {
           emailed: boolean
           id: string
           meta: Json | null
-          results: Json
+          results: NonNullable<Json>
           scheduled_scan_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           count: number
           created_at?: string
           emailed?: boolean
           id?: string
           meta?: Json | null
-          results: Json
+          results: NonNullable<Json>
           scheduled_scan_id: string
           user_id: string
         }
@@ -568,7 +585,7 @@ export type Database = {
           emailed?: boolean
           id?: string
           meta?: Json | null
-          results?: Json
+          results?: NonNullable<Json>
           scheduled_scan_id?: string
           user_id?: string
         }
@@ -587,7 +604,7 @@ export type Database = {
           created_at: string
           email: string
           enabled: boolean
-          filters: Json
+          filters: NonNullable<Json>
           frequency_per_day: number
           id: string
           last_run_at: string | null
@@ -595,11 +612,12 @@ export type Database = {
           saved_filter_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
           enabled?: boolean
-          filters: Json
+          filters: NonNullable<Json>
           frequency_per_day?: number
           id?: string
           last_run_at?: string | null
@@ -611,7 +629,7 @@ export type Database = {
           created_at?: string
           email?: string
           enabled?: boolean
-          filters?: Json
+          filters?: NonNullable<Json>
           frequency_per_day?: number
           id?: string
           last_run_at?: string | null
@@ -645,6 +663,7 @@ export type Database = {
           started_at: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           deal_type?: string | null
           duration_ms?: number | null
@@ -682,6 +701,7 @@ export type Database = {
           event_id: string
           processed_at: string
         }
+        ComputedFields: never
         Insert: {
           event_id: string
           processed_at?: string
@@ -705,6 +725,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at_period_end?: boolean
           created_at?: string
@@ -741,6 +762,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           excluded_localities?: string[]
@@ -768,6 +790,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
