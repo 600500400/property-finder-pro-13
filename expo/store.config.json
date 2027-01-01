@@ -1,0 +1,35 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "RealityScanner: Nabídky",
+        "subtitle": "Výnos z nájmu a ceny ČSÚ",
+        "description": "Vidíte nabídku nemovitosti a nevíte, jestli je cena férová? RealityScanner vám pomůže udělat si rychlý obrázek.\n\nU každé nabídky najdete hrubý výnos z nájmu, díky kterému snadno porovnáte, jak se nemovitost může vyplatit.\n\nKromě toho uvidíte cenu nabídky vůči realizovaným cenám ČSÚ za rok 2025. Získáte tak oporu v oficiálních datech místo dojmu z inzerátu.\n\nAplikace je navržená přehledně a rychle. Projdete nabídky, otevřete detail a hned vidíte čísla, která jsou pro rozhodnutí důležitá.\n\nSrovnávejte nabídky s chladnou hlavou a vybírejte informovaněji.",
+        "keywords": [
+          "reality",
+          "byty",
+          "investice",
+          "nemovitosti",
+          "cena",
+          "pronájem",
+          "inzeráty",
+          "realitní",
+          "domy",
+          "analýza",
+          "porovnání"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "RealityScanner: nabídky bytů",
+        "shortDescription": "Hrubý výnos z nájmu a srovnání cen nabídek s realizovanými cenami ČSÚ.",
+        "fullDescription": "RealityScanner pomáhá posoudit nabídky nemovitostí dřív, než se rozhodnete. U každého inzerátu ukazuje čísla, která o investici a férové ceně říkají nejvíc.\n\nHrubý výnos z nájmu\nV detailu každé nabídky najdete hrubý výnos z nájmu. Je to rychlý způsob, jak porovnat, jak se různé byty a domy mohou vyplatit, a vybrat ty, které stojí za bližší pohled.\n\nCena vůči realizovaným cenám ČSÚ\nAplikace srovnává cenu nabídky s realizovanými cenami Českého statistického úřadu za rok 2025. Díky tomu posoudíte, zda je požadovaná částka v souladu s oficiálními daty, nebo je nad nimi.\n\nPřehledné procházení nabídek\nSeznam nabídek otevřete jedním klepnutím a hned přejdete na detail. Vše je navržené jednoduše, aby bylo srovnávání rychlé i při projíždění většího počtu inzerátů.\n\nPro koho je určena\nHodí se pro kupující, kteří chtějí vědět, jestli cena odpovídá trhu, i pro investory, kteří sledují výnosnost pronájmu. Každý najde podklady pro chladnější a informovanější rozhodnutí.\n\nStáhněte si aplikaci a prohlédněte si nabídky z pohledu čísel, ne jen fotografií a popisků."
+      }
+    }
+  }
+}
